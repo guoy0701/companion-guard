@@ -1,0 +1,15 @@
+{
+  "port": 8790,
+  "db": "companion_guard.db",
+  "upstream_base": "https://api.deepseek.com/v1",
+  "proxy_keys": ["换成你自己生成的随机串"],
+  "admin_token": "换成另一个随机串",
+  "unknown_age_policy": "minor",
+  "complaint_url": "https://example.com/report",
+  "notify_webhook": "http://127.0.0.1:9000/companion-alert",
+  "personas": {
+    "xiaoqing": {"name": "小晴（虚拟女友）", "intimate": true},
+    "tutor": {"name": "口语陪练", "intimate": false}
+  },
+  "store_transcripts": false
+}
